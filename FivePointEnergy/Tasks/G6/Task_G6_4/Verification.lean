@@ -1,5 +1,3 @@
-module
-
 import FivePointEnergy.Tasks.G6.Task_G6_4.Closure
 import Verification.AxiomAudit
 
