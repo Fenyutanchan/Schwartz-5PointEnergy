@@ -1,5 +1,3 @@
-module
-
 import FivePointEnergy.Tasks.G2.Task_G2_5.Conditional
 import Verification.AxiomAudit
 
